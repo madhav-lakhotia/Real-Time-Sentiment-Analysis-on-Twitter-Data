@@ -31,7 +31,7 @@ This application extracts short-form text streams, cleans raw input via regex-ba
 
 1. **Clone the repository:**
 ```bash
-git clone [https://github.com/](https://github.com/)<your-username>/realtime-sentiment-analysis.git
+git clone https://github.com/madhav-lakhotia/realtime-sentiment-analysis.git
 cd realtime-sentiment-analysis
 
 ```
